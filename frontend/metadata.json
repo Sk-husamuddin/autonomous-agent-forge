@@ -1,0 +1,6 @@
+{
+  "name": "Terra AI — Market Research Agent",
+  "description": "Autonomous market research agent dashboard with live node execution tracking, TAM/SAM/SOM analysis, sentiment visualization, and PDF report downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

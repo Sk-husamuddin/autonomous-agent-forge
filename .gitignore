@@ -1,0 +1,216 @@
+# ============================================================
+# Autonomous Agent Forge - .gitignore
+# ============================================================
+
+# ------------------------------------------------------------
+# Environment & Secrets
+# ------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# API keys / credentials
+*.pem
+*.key
+*.crt
+credentials.json
+service-account.json
+
+# ------------------------------------------------------------
+# Python
+# ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+*.so
+*.pyd
+
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.pytype/
+.tox/
+.nox/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ------------------------------------------------------------
+# Jupyter / Interactive Python
+# ------------------------------------------------------------
+.ipynb_checkpoints/
+
+# ------------------------------------------------------------
+# Node / React / Vite
+# ------------------------------------------------------------
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/
+.yarn-cache/
+.yarn-integrity
+
+# Build output
+dist/
+build/
+.vite/
+.cache/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ------------------------------------------------------------
+# Frontend Environment
+# ------------------------------------------------------------
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# ------------------------------------------------------------
+# Backend Environment
+# ------------------------------------------------------------
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# ------------------------------------------------------------
+# Generated Reports & Artifacts
+# ------------------------------------------------------------
+reports/
+report/
+generated_reports/
+generated/
+output/
+outputs/
+
+*.pdf
+*.csv
+*.xlsx
+
+# ------------------------------------------------------------
+# Runtime / Agent State
+# ------------------------------------------------------------
+runs/
+run/
+run_state/
+runtime/
+state/
+tmp/
+temp/
+logs/
+
+*.json.tmp
+*.lock
+*.pid
+
+# Ignore generated JSON state but keep intentional config files
+*.state.json
+*.run.json
+
+# ------------------------------------------------------------
+# Databases / Local Persistence
+# ------------------------------------------------------------
+*.db
+*.sqlite
+*.sqlite3
+
+mongodb/
+mongo/
+data/
+storage/
+
+# Vector stores / embeddings / local caches
+chroma_db/
+chroma/
+vector_store/
+vector_db/
+embeddings/
+.cache/
+cache/
+
+# ------------------------------------------------------------
+# Testing / Coverage
+# ------------------------------------------------------------
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# Frontend test output
+playwright-report/
+test-results/
+.nyc_output/
+
+# ------------------------------------------------------------
+# IDEs & Editors
+# ------------------------------------------------------------
+.vscode/
+.idea/
+*.iml
+
+# VS Code local history
+.history/
+
+# Vim
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# ------------------------------------------------------------
+# Docker
+# ------------------------------------------------------------
+.docker/
+docker-compose.override.yml
+
+# ------------------------------------------------------------
+# OS / Temporary Files
+# ------------------------------------------------------------
+*.tmp
+*.temp
+*.bak
+*.old
+
+# ------------------------------------------------------------
+# TypeScript
+# ------------------------------------------------------------
+*.tsbuildinfo
+
+# ------------------------------------------------------------
+# Vercel / Deployment
+# ------------------------------------------------------------
+.vercel/
+
+# ------------------------------------------------------------
+# Miscellaneous Generated Files
+# ------------------------------------------------------------
+*.log
+*.out
+*.pid
+*.seed
